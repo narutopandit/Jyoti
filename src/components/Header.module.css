@@ -1,0 +1,134 @@
+.header {
+  flex: 0 0 auto;
+}
+
+.topbar {
+  display: none;
+}
+
+.pageHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 36px var(--page-pad) 8px;
+}
+
+.titleBlock {
+  min-width: 0;
+}
+
+.title {
+  color: var(--color-ink);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.subtitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+  color: var(--color-muted);
+  font-size: 15px;
+}
+
+.subtitleDivider {
+  width: 1px;
+  height: 16px;
+  background-color: #c3d3d0;
+}
+
+.period {
+  flex: 0 0 auto;
+  padding: 9px 18px;
+  border: 1px solid var(--color-divider);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.topMonogram {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(217, 239, 232, 0.35);
+  border-radius: 9px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #e4f5ef;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.topTitle {
+  overflow: hidden;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.menuButton {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-left: auto;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-sm);
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.menuButton:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+@media (max-width: 1119px) {
+  .topbar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px var(--page-pad);
+    background-color: var(--color-navy);
+  }
+
+  .pageHead {
+    padding-top: 28px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .pageHead {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  .period {
+    padding: 7px 14px;
+    font-size: 13px;
+  }
+}

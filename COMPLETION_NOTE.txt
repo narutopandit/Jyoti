@@ -1,0 +1,77 @@
+JYOTI PANDEY | RESPONSIVE REACT SALES DASHBOARD
+Job ID: HijtkE4yeRrEHZ98FoLn
+Completed: 30 November 2026
+
+------------------------------------------------------------
+WORK DONE
+------------------------------------------------------------
+Implemented the full React + Vite dashboard from the supplied starter scaffold
+and design references:
+
+- App shell: persistent navy sidebar (brand lockup, numbered navigation with
+  active state), page header with reporting period, responsive main region.
+- Dashboard: three summary cards using /api/summary values (Total sales
+  INR 54,888, Completed 12, Pending 12) and a transaction log from
+  /api/transactions (48 rows).
+- State management with React hooks: status filter (All/Completed/Pending/
+  Refunded/Failed), optional inclusive date range, date ordering
+  (Newest/Oldest) with stable tie-breaking, and a reset control.
+- Clear loading (skeleton + aria-busy status), empty, and API-unavailable
+  states, with a retry action.
+- Reusable components (Header, Sidebar, Dashboard, SummaryCard,
+  TransactionTable) each with its own CSS Module; design tokens in
+  src/styles/base.css. No inline styles, no UI framework.
+- Responsive at 1440 / 1024 / 768 and 390 px with no page-level horizontal
+  scrolling; the table scrolls inside its panel on tablet and reflows to
+  per-transaction cards on mobile.
+- Bundled copy of the read-only mock API in mock-backend/ so reviewers can run
+  the data source locally.
+
+------------------------------------------------------------
+URLS / HOW TO RUN
+------------------------------------------------------------
+Repository: not published - the source is this folder (git-ready, no
+node_modules or dist committed).
+Live deployment: none. The app is static and deployable, but the supplied API
+is a local Python server; a hosted copy would need those endpoints hosted and
+CORS updated. See README.md "Deployment note".
+
+Local run:
+  1) cd mock-backend && python server.py        -> http://localhost:8768
+  2) npm install && npm run dev                 -> http://localhost:5173
+  3) npm run build                             -> dist/
+
+API base URL is configurable with VITE_API_BASE_URL (.env.example included).
+The supplied API only allows Origin http://localhost:5173, so use that host.
+
+------------------------------------------------------------
+TESTING ACTUALLY PERFORMED
+------------------------------------------------------------
+Environment: Chrome (headless new, Chrome DevTools viewport emulation) on
+Windows 11, Node 22, Python 3.13. Dev server + mock API running locally.
+
+- node scripts/qa-check.mjs: 26/26 checks passed; raw log in docs/QA_RUN.txt.
+  Covered: /health 200, summary reconciliation (54888 = sum of Completed),
+  48 unique transaction IDs, sidebar active state, header controls, card
+  values, table rows, each status filter (12 rows each), reset, both sort
+  orders, empty state, API failure, loading state, responsive overflow at
+  1440/1024/768/390, keyboard tab order, Escape-closes-drawer, semantics,
+  design tokens, and zero console errors/exceptions.
+- npm run build completed successfully.
+- Screenshots captured at 1440x920, 1024x900, 768x1400 and 390x1200, plus
+  filtered, empty, loading, error and mobile-navigation states, in
+  docs/screenshots/.
+- docs/QA_TEST_CASES.csv completed with the observed results.
+
+Not tested: Safari/Firefox, real screen readers, deployed hosting, and any
+viewport above 1440px.
+
+------------------------------------------------------------
+KNOWN LIMITATIONS
+------------------------------------------------------------
+- Read-only data; no authentication, editing or persistence.
+- Customers and Reports navigation items are placeholders marked "Soon";
+  only Overview and Transactions exist in this build.
+- Date inputs use the browser's native date control; display format follows the
+  browser locale, while table dates are always formatted as DD Mon YYYY.
+- No live demo URL, so the reviewer must run the API and dev server locally.

@@ -1,0 +1,482 @@
+[
+  {
+    "transaction_id": "JT-0001",
+    "date": "2026-11-04",
+    "customer": "Meera Patel",
+    "product": "Team Growth",
+    "region": "West",
+    "status": "Completed",
+    "amount_inr": 2499,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0002",
+    "date": "2026-11-07",
+    "customer": "Kiran Shah",
+    "product": "Enterprise Desk",
+    "region": "East",
+    "status": "Pending",
+    "amount_inr": 8999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0003",
+    "date": "2026-11-10",
+    "customer": "Ananya Iyer",
+    "product": "Team Growth",
+    "region": "South",
+    "status": "Refunded",
+    "amount_inr": 2499,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0004",
+    "date": "2026-11-13",
+    "customer": "Kabir Singh",
+    "product": "Automation Plus",
+    "region": "North",
+    "status": "Failed",
+    "amount_inr": 4999,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0005",
+    "date": "2026-11-16",
+    "customer": "Neha Rao",
+    "product": "Studio Starter",
+    "region": "West",
+    "status": "Pending",
+    "amount_inr": 1299,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0006",
+    "date": "2026-11-19",
+    "customer": "Rohan Das",
+    "product": "Automation Plus",
+    "region": "East",
+    "status": "Refunded",
+    "amount_inr": 4999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0007",
+    "date": "2026-11-22",
+    "customer": "Isha Sen",
+    "product": "Enterprise Desk",
+    "region": "South",
+    "status": "Failed",
+    "amount_inr": 8999,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0008",
+    "date": "2026-11-25",
+    "customer": "Aditya Jain",
+    "product": "Team Growth",
+    "region": "North",
+    "status": "Completed",
+    "amount_inr": 2999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0009",
+    "date": "2026-11-01",
+    "customer": "Sara Khan",
+    "product": "Enterprise Desk",
+    "region": "West",
+    "status": "Refunded",
+    "amount_inr": 8999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0010",
+    "date": "2026-11-04",
+    "customer": "Aarav Mehta",
+    "product": "Studio Starter",
+    "region": "East",
+    "status": "Failed",
+    "amount_inr": 1299,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0011",
+    "date": "2026-11-07",
+    "customer": "Meera Patel",
+    "product": "Automation Plus",
+    "region": "South",
+    "status": "Completed",
+    "amount_inr": 4999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0012",
+    "date": "2026-11-10",
+    "customer": "Kiran Shah",
+    "product": "Studio Starter",
+    "region": "North",
+    "status": "Pending",
+    "amount_inr": 1299,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0013",
+    "date": "2026-11-13",
+    "customer": "Ananya Iyer",
+    "product": "Team Growth",
+    "region": "West",
+    "status": "Failed",
+    "amount_inr": 2499,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0014",
+    "date": "2026-11-16",
+    "customer": "Kabir Singh",
+    "product": "Enterprise Desk",
+    "region": "East",
+    "status": "Completed",
+    "amount_inr": 8999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0015",
+    "date": "2026-11-19",
+    "customer": "Neha Rao",
+    "product": "Team Growth",
+    "region": "South",
+    "status": "Pending",
+    "amount_inr": 2499,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0016",
+    "date": "2026-11-22",
+    "customer": "Rohan Das",
+    "product": "Automation Plus",
+    "region": "North",
+    "status": "Refunded",
+    "amount_inr": 5499,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0017",
+    "date": "2026-11-25",
+    "customer": "Isha Sen",
+    "product": "Studio Starter",
+    "region": "West",
+    "status": "Completed",
+    "amount_inr": 1299,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0018",
+    "date": "2026-11-01",
+    "customer": "Aditya Jain",
+    "product": "Automation Plus",
+    "region": "East",
+    "status": "Pending",
+    "amount_inr": 4999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0019",
+    "date": "2026-11-04",
+    "customer": "Sara Khan",
+    "product": "Enterprise Desk",
+    "region": "South",
+    "status": "Refunded",
+    "amount_inr": 8999,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0020",
+    "date": "2026-11-07",
+    "customer": "Aarav Mehta",
+    "product": "Team Growth",
+    "region": "North",
+    "status": "Failed",
+    "amount_inr": 2499,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0021",
+    "date": "2026-11-10",
+    "customer": "Meera Patel",
+    "product": "Enterprise Desk",
+    "region": "West",
+    "status": "Pending",
+    "amount_inr": 8999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0022",
+    "date": "2026-11-13",
+    "customer": "Kiran Shah",
+    "product": "Studio Starter",
+    "region": "East",
+    "status": "Refunded",
+    "amount_inr": 1299,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0023",
+    "date": "2026-11-16",
+    "customer": "Ananya Iyer",
+    "product": "Automation Plus",
+    "region": "South",
+    "status": "Failed",
+    "amount_inr": 4999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0024",
+    "date": "2026-11-19",
+    "customer": "Kabir Singh",
+    "product": "Studio Starter",
+    "region": "North",
+    "status": "Completed",
+    "amount_inr": 1799,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0025",
+    "date": "2026-11-22",
+    "customer": "Neha Rao",
+    "product": "Team Growth",
+    "region": "West",
+    "status": "Refunded",
+    "amount_inr": 2499,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0026",
+    "date": "2026-11-25",
+    "customer": "Rohan Das",
+    "product": "Enterprise Desk",
+    "region": "East",
+    "status": "Failed",
+    "amount_inr": 8999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0027",
+    "date": "2026-11-01",
+    "customer": "Isha Sen",
+    "product": "Team Growth",
+    "region": "South",
+    "status": "Completed",
+    "amount_inr": 2499,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0028",
+    "date": "2026-11-04",
+    "customer": "Aditya Jain",
+    "product": "Automation Plus",
+    "region": "North",
+    "status": "Pending",
+    "amount_inr": 4999,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0029",
+    "date": "2026-11-07",
+    "customer": "Sara Khan",
+    "product": "Studio Starter",
+    "region": "West",
+    "status": "Failed",
+    "amount_inr": 1299,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0030",
+    "date": "2026-11-10",
+    "customer": "Aarav Mehta",
+    "product": "Automation Plus",
+    "region": "East",
+    "status": "Completed",
+    "amount_inr": 4999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0031",
+    "date": "2026-11-13",
+    "customer": "Meera Patel",
+    "product": "Enterprise Desk",
+    "region": "South",
+    "status": "Pending",
+    "amount_inr": 8999,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0032",
+    "date": "2026-11-16",
+    "customer": "Kiran Shah",
+    "product": "Team Growth",
+    "region": "North",
+    "status": "Refunded",
+    "amount_inr": 2999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0033",
+    "date": "2026-11-19",
+    "customer": "Ananya Iyer",
+    "product": "Enterprise Desk",
+    "region": "West",
+    "status": "Completed",
+    "amount_inr": 8999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0034",
+    "date": "2026-11-22",
+    "customer": "Kabir Singh",
+    "product": "Studio Starter",
+    "region": "East",
+    "status": "Pending",
+    "amount_inr": 1299,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0035",
+    "date": "2026-11-25",
+    "customer": "Neha Rao",
+    "product": "Automation Plus",
+    "region": "South",
+    "status": "Refunded",
+    "amount_inr": 4999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0036",
+    "date": "2026-11-01",
+    "customer": "Rohan Das",
+    "product": "Studio Starter",
+    "region": "North",
+    "status": "Failed",
+    "amount_inr": 1299,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0037",
+    "date": "2026-11-04",
+    "customer": "Isha Sen",
+    "product": "Team Growth",
+    "region": "West",
+    "status": "Pending",
+    "amount_inr": 2499,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0038",
+    "date": "2026-11-07",
+    "customer": "Aditya Jain",
+    "product": "Enterprise Desk",
+    "region": "East",
+    "status": "Refunded",
+    "amount_inr": 8999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0039",
+    "date": "2026-11-10",
+    "customer": "Sara Khan",
+    "product": "Team Growth",
+    "region": "South",
+    "status": "Failed",
+    "amount_inr": 2499,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0040",
+    "date": "2026-11-13",
+    "customer": "Aarav Mehta",
+    "product": "Automation Plus",
+    "region": "North",
+    "status": "Completed",
+    "amount_inr": 5499,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0041",
+    "date": "2026-11-16",
+    "customer": "Meera Patel",
+    "product": "Studio Starter",
+    "region": "West",
+    "status": "Refunded",
+    "amount_inr": 1299,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0042",
+    "date": "2026-11-19",
+    "customer": "Kiran Shah",
+    "product": "Automation Plus",
+    "region": "East",
+    "status": "Failed",
+    "amount_inr": 4999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0043",
+    "date": "2026-11-22",
+    "customer": "Ananya Iyer",
+    "product": "Enterprise Desk",
+    "region": "South",
+    "status": "Completed",
+    "amount_inr": 8999,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0044",
+    "date": "2026-11-25",
+    "customer": "Kabir Singh",
+    "product": "Team Growth",
+    "region": "North",
+    "status": "Pending",
+    "amount_inr": 2499,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0045",
+    "date": "2026-11-01",
+    "customer": "Neha Rao",
+    "product": "Enterprise Desk",
+    "region": "West",
+    "status": "Failed",
+    "amount_inr": 8999,
+    "payment_method": "UPI"
+  },
+  {
+    "transaction_id": "JT-0046",
+    "date": "2026-11-04",
+    "customer": "Rohan Das",
+    "product": "Studio Starter",
+    "region": "East",
+    "status": "Completed",
+    "amount_inr": 1299,
+    "payment_method": "Card"
+  },
+  {
+    "transaction_id": "JT-0047",
+    "date": "2026-11-07",
+    "customer": "Isha Sen",
+    "product": "Automation Plus",
+    "region": "South",
+    "status": "Pending",
+    "amount_inr": 4999,
+    "payment_method": "Net Banking"
+  },
+  {
+    "transaction_id": "JT-0048",
+    "date": "2026-11-10",
+    "customer": "Aditya Jain",
+    "product": "Studio Starter",
+    "region": "North",
+    "status": "Refunded",
+    "amount_inr": 1799,
+    "payment_method": "UPI"
+  }
+]

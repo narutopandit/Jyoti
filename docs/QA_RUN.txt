@@ -1,0 +1,32 @@
+QA run — 2026-11-30T12:54:57.116Z
+App: http://localhost:5173/   API: http://localhost:8768
+Browser: Google Chrome (headless, Chrome DevTools emulation)
+
+QA-01,Check API health,Pass,GET /health → 200
+QA-02,Check summary endpoint,Pass,completed sum 54888 = total_sales_inr 54888; completed 12; pending 12
+QA-03,Check transactions endpoint,Pass,48 rows, 48 unique transaction IDs
+QA-05,Header,Pass,h1 "Sales overview", period "November 2026", 4 controls
+QA-06,Summary cards,Pass,Total salesINR 54,888Completed transactions only | Completed12Paid in full | Pending12Awaiting payment
+QA-07,Table rendering,Pass,48 rows rendered, 48 unique IDs
+QA-04,Sidebar links,Pass,active item "02Transactions", hash #transactions
+QA-08,Completed filter,Pass,12 rows, all statuses Completed
+QA-09,Pending filter,Pass,12 rows, all statuses Pending
+QA-10,Refunded filter,Pass,12 rows, all statuses Refunded
+QA-11,Failed filter,Pass,12 rows, all statuses Failed
+QA-12,Filter reset,Pass,48 rows, status All, sort newest
+QA-13,Sort latest,Pass,first 2026-11-25 … last 2026-11-01
+QA-14,Sort earliest,Pass,first 2026-11-01 … last 2026-11-25
+QA-15,Empty state,Pass,"No transactions match these filters" / "Showing 0 of 48 transactions"
+QA-23,Semantic elements,Pass,6 scope=col headers, caption present
+QA-22,Keyboard,Pass,first Tab → "Skip to dashboard content", second Tab → A "01Overview"
+QA-24,Visual consistency,Pass,navy sidebar, #F5F8F7 page, h1 30px, radius 18px, padding 22px 26px 24px
+QA-26,Console,Pass,no console errors or uncaught exceptions
+QA-16,API unavailable,Pass,Dashboard data could not be loadedCould not reach the dashboard API. Check that the local read-only API is running and a
+QA-17,Loading state,Pass,Loading dashboard data…
+QA-18,Desktop 1440px,Pass,scrollWidth 1440/1440, 3 card column(s), sidebar visible, table overflow auto
+QA-19,Small desktop 1024px,Pass,scrollWidth 1024/1024, 3 card column(s), sidebar hidden, table overflow auto
+QA-20,Tablet 768px,Pass,scrollWidth 768/768, 1 card column(s), sidebar hidden, table overflow auto
+QA-21,Mobile 390px,Pass,scrollWidth 390/390, 1 card column(s), sidebar hidden, table overflow visible
+QA-21b,Mobile navigation,Pass,open: aria-expanded=true/visible, Escape → false/hidden
+
+Summary: 26/26 passed

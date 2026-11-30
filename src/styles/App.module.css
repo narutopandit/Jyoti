@@ -1,0 +1,47 @@
+.app {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+}
+
+.main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.skipLink {
+  position: fixed;
+  top: -80px;
+  left: 16px;
+  z-index: 100;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  color: var(--color-navy);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(23, 47, 67, 0.24);
+  transition: top 150ms ease;
+}
+
+.skipLink:focus {
+  top: 16px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  padding: 0;
+  border: 0;
+  background-color: rgba(23, 47, 67, 0.45);
+  cursor: pointer;
+}
+
+@media (min-width: 1120px) {
+  .overlay {
+    display: none;
+  }
+}

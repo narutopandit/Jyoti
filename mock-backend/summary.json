@@ -1,0 +1,9 @@
+{
+  "total_sales_inr": 54888,
+  "completed_transactions": 12,
+  "pending_transactions": 12,
+  "refunds_count": 12,
+  "currency": "INR",
+  "as_of": "2026-11-28",
+  "basis": "total sales sums completed transaction amounts only"
+}

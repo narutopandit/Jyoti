@@ -1,0 +1,19 @@
+Production build evidence — 30 November 2026
+
+Command:
+  npm run build
+
+Output:
+  > jyoti-sales-dashboard@1.0.0 build
+  > vite build
+
+  vite v5.4.21 building for production...
+  ✓ 45 modules transformed.
+  rendering chunks...
+  computing gzip size...
+  dist/index.html                   0.69 kB │ gzip:  0.41 kB
+  dist/assets/index-CQHHBcAk.css   15.00 kB │ gzip:  3.75 kB
+  dist/assets/index-TXFqe1I4.js   157.65 kB │ gzip: 50.77 kB
+  ✓ built in 901ms
+
+Exit status: 0

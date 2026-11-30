@@ -1,0 +1,150 @@
+.dashboard {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+  padding: 8px var(--page-pad) 56px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.loadingStatus {
+  color: var(--color-muted);
+  font-size: 14px;
+}
+
+.skeletonCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+  margin-top: 12px;
+}
+
+.skeletonCard,
+.skeletonLine,
+.skeletonLineShort,
+.skeletonRow {
+  background: linear-gradient(90deg, #edf3f1 25%, #f8fbfa 37%, #edf3f1 63%);
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+.skeletonCard {
+  height: 138px;
+  border-radius: var(--radius-lg);
+}
+
+.skeletonPanel {
+  margin-top: var(--space-3);
+  padding: 28px;
+  border: 1px solid rgba(220, 231, 229, 0.9);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+}
+
+.skeletonLine {
+  width: 220px;
+  height: 18px;
+  border-radius: 6px;
+}
+
+.skeletonLineShort {
+  width: 140px;
+  height: 12px;
+  margin-top: 12px;
+  border-radius: 6px;
+}
+
+.skeletonRows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.skeletonRow {
+  height: 42px;
+  border-radius: var(--radius-sm);
+}
+
+.errorPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 28px;
+  border: 1px solid #f0cfc9;
+  border-radius: var(--radius-lg);
+  background-color: #fdf6f4;
+}
+
+.errorTitle {
+  color: #7c2d24;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.errorText,
+.errorHint {
+  max-width: 70ch;
+  color: #6c4b45;
+  font-size: 14px;
+}
+
+.code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background-color: #f5e4e0;
+  color: #7c2d24;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.retryButton {
+  margin-top: 6px;
+  height: 40px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-teal);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.retryButton:hover {
+  background-color: var(--color-teal-deep);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0 50%;
+  }
+}
+
+@media (max-width: 899px) {
+  .cards,
+  .skeletonCards {
+    grid-template-columns: 1fr;
+  }
+
+  .skeletonPanel {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding-bottom: 40px;
+  }
+}

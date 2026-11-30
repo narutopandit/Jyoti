@@ -1,0 +1,27 @@
+Case_ID,Area,Expected_Result,Actual_Result,Status,Evidence_File
+QA-01,Check API health,GET /health returns 200,"GET /health returned 200 (""status"": ""ok"", ""service"": ""jyoti-dashboard-api"")",Pass,docs/QA_RUN.txt
+QA-02,Check summary endpoint,Values reconcile with completed transactions,"Completed amounts sum to 54888 which equals total_sales_inr 54888; completed_transactions 12; pending_transactions 12",Pass,docs/QA_RUN.txt
+QA-03,Check transactions endpoint,48 unique Transaction IDs,"48 rows and 48 unique transaction IDs from the API; 48 unique IDs rendered in the table",Pass,docs/QA_RUN.txt
+QA-04,Sidebar links,Navigation active state works,"Overview active on load; clicking Transactions set aria-current=page on item 02 and hash #transactions; clicking Overview restored item 01",Pass,docs/QA_RUN.txt
+QA-05,Header,Page context and controls display,"h1 ""Sales overview"", subtitle ""Performance and transaction activity | November 2026"", period chip ""November 2026"" and 4 filter controls present",Pass,docs/QA_RUN.txt
+QA-06,Summary cards,3 cards use API values,"Total sales INR 54,888; Completed 12; Pending 12 - all from /api/summary",Pass,docs/QA_RUN.txt
+QA-07,Table rendering,Transactions show in rows,"48 rows rendered with transaction ID, customer, product, date, status and INR amount",Pass,docs/QA_RUN.txt
+QA-08,Status filter,Completed returns only completed entries,"Completed filter returned 12 rows, every row status Completed",Pass,docs/QA_RUN.txt
+QA-09,Pending filter,Pending returns only pending entries,"Pending filter returned 12 rows, every row status Pending",Pass,docs/QA_RUN.txt
+QA-10,Refund filter,Refunded returns only refunded entries,"Refunded filter returned 12 rows, every row status Refunded",Pass,docs/QA_RUN.txt
+QA-11,Failed filter,Failed returns only failed entries,"Failed filter returned 12 rows, every row status Failed",Pass,docs/QA_RUN.txt
+QA-12,Filter reset,All returns complete list,"Reset restored 48 rows, status All, sort newest, reset button disabled again",Pass,docs/QA_RUN.txt
+QA-13,Sort latest,Dates descending,"Newest first ordered 2026-11-25 down to 2026-11-01 with no date inversions",Pass,docs/QA_RUN.txt
+QA-14,Sort earliest,Dates ascending,"Oldest first ordered 2026-11-01 up to 2026-11-25 with no date inversions",Pass,docs/QA_RUN.txt
+QA-15,Empty state,Graceful no-results message,"From date 2026-11-26 returned ""No transactions match these filters"" and ""Showing 0 of 48 transactions"" with a Reset filters button",Pass,docs/screenshots/state-filter-empty-768.png
+QA-16,API unavailable,Helpful error message,"With API requests failed the page showed ""Dashboard data could not be loaded"", the API URL, the start command and a Try again button",Pass,docs/screenshots/state-error-1440.png
+QA-17,Loading state,Loading information accessible,"While /api/summary was paused the main region stayed aria-busy=true with the visible status ""Loading dashboard data…"" and skeleton cards",Pass,docs/screenshots/state-loading-1440.png
+QA-18,Desktop,1440px stable,"1440x920: document scrollWidth 1440 = clientWidth 1440, 3 card columns, persistent sidebar",Pass,docs/screenshots/desktop-1440.png
+QA-19,Small desktop,1024px stable,"1024x900: document scrollWidth 1024 = clientWidth 1024, 3 card columns, collapsible navigation",Pass,docs/screenshots/desktop-1024.png
+QA-20,Tablet,768px stable,"768x1400: document scrollWidth 768 = clientWidth 768, stacked cards, all six table columns fit inside the panel (scroll fallback kept)",Pass,docs/screenshots/tablet-768.png
+QA-21,Mobile,390px no page overflow,"390x1200: document scrollWidth 390 = clientWidth 390, stacked cards, table reflows to transaction cards",Pass,docs/screenshots/mobile-390.png
+QA-22,Keyboard,Buttons/controls keyboard operable,"First Tab focused the skip link, second Tab focused the Overview navigation link; Escape closed the mobile navigation",Pass,docs/QA_RUN.txt
+QA-23,Semantic elements,"Use header, nav, main, table","header, nav[aria-label], main and table present; 6 scope=col headers and a table caption",Pass,docs/QA_RUN.txt
+QA-24,Visual consistency,Palette/spacing match references,"Sidebar rgb(23,47,67), page #F5F8F7, h1 30px, card radius 18px, card padding 22px 26px 24px",Pass,docs/QA_RUN.txt
+QA-25,Build,npm run build succeeds,"vite build completed successfully: 45 modules, dist/assets/index-*.js 157.65 kB, index-*.css 15.00 kB, exit 0",Pass,docs/BUILD.txt
+QA-26,Console,No runtime warnings/errors,"No console errors or uncaught exceptions during load, filtering, sorting and reset",Pass,docs/QA_RUN.txt

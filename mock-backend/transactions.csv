@@ -1,0 +1,49 @@
+transaction_id,date,customer,product,region,status,amount_inr,payment_method
+JT-0001,2026-11-04,Meera Patel,Team Growth,West,Completed,2499,Card
+JT-0002,2026-11-07,Kiran Shah,Enterprise Desk,East,Pending,8999,Net Banking
+JT-0003,2026-11-10,Ananya Iyer,Team Growth,South,Refunded,2499,UPI
+JT-0004,2026-11-13,Kabir Singh,Automation Plus,North,Failed,4999,Card
+JT-0005,2026-11-16,Neha Rao,Studio Starter,West,Pending,1299,Net Banking
+JT-0006,2026-11-19,Rohan Das,Automation Plus,East,Refunded,4999,UPI
+JT-0007,2026-11-22,Isha Sen,Enterprise Desk,South,Failed,8999,Card
+JT-0008,2026-11-25,Aditya Jain,Team Growth,North,Completed,2999,Net Banking
+JT-0009,2026-11-01,Sara Khan,Enterprise Desk,West,Refunded,8999,UPI
+JT-0010,2026-11-04,Aarav Mehta,Studio Starter,East,Failed,1299,Card
+JT-0011,2026-11-07,Meera Patel,Automation Plus,South,Completed,4999,Net Banking
+JT-0012,2026-11-10,Kiran Shah,Studio Starter,North,Pending,1299,UPI
+JT-0013,2026-11-13,Ananya Iyer,Team Growth,West,Failed,2499,Card
+JT-0014,2026-11-16,Kabir Singh,Enterprise Desk,East,Completed,8999,Net Banking
+JT-0015,2026-11-19,Neha Rao,Team Growth,South,Pending,2499,UPI
+JT-0016,2026-11-22,Rohan Das,Automation Plus,North,Refunded,5499,Card
+JT-0017,2026-11-25,Isha Sen,Studio Starter,West,Completed,1299,Net Banking
+JT-0018,2026-11-01,Aditya Jain,Automation Plus,East,Pending,4999,UPI
+JT-0019,2026-11-04,Sara Khan,Enterprise Desk,South,Refunded,8999,Card
+JT-0020,2026-11-07,Aarav Mehta,Team Growth,North,Failed,2499,Net Banking
+JT-0021,2026-11-10,Meera Patel,Enterprise Desk,West,Pending,8999,UPI
+JT-0022,2026-11-13,Kiran Shah,Studio Starter,East,Refunded,1299,Card
+JT-0023,2026-11-16,Ananya Iyer,Automation Plus,South,Failed,4999,Net Banking
+JT-0024,2026-11-19,Kabir Singh,Studio Starter,North,Completed,1799,UPI
+JT-0025,2026-11-22,Neha Rao,Team Growth,West,Refunded,2499,Card
+JT-0026,2026-11-25,Rohan Das,Enterprise Desk,East,Failed,8999,Net Banking
+JT-0027,2026-11-01,Isha Sen,Team Growth,South,Completed,2499,UPI
+JT-0028,2026-11-04,Aditya Jain,Automation Plus,North,Pending,4999,Card
+JT-0029,2026-11-07,Sara Khan,Studio Starter,West,Failed,1299,Net Banking
+JT-0030,2026-11-10,Aarav Mehta,Automation Plus,East,Completed,4999,UPI
+JT-0031,2026-11-13,Meera Patel,Enterprise Desk,South,Pending,8999,Card
+JT-0032,2026-11-16,Kiran Shah,Team Growth,North,Refunded,2999,Net Banking
+JT-0033,2026-11-19,Ananya Iyer,Enterprise Desk,West,Completed,8999,UPI
+JT-0034,2026-11-22,Kabir Singh,Studio Starter,East,Pending,1299,Card
+JT-0035,2026-11-25,Neha Rao,Automation Plus,South,Refunded,4999,Net Banking
+JT-0036,2026-11-01,Rohan Das,Studio Starter,North,Failed,1299,UPI
+JT-0037,2026-11-04,Isha Sen,Team Growth,West,Pending,2499,Card
+JT-0038,2026-11-07,Aditya Jain,Enterprise Desk,East,Refunded,8999,Net Banking
+JT-0039,2026-11-10,Sara Khan,Team Growth,South,Failed,2499,UPI
+JT-0040,2026-11-13,Aarav Mehta,Automation Plus,North,Completed,5499,Card
+JT-0041,2026-11-16,Meera Patel,Studio Starter,West,Refunded,1299,Net Banking
+JT-0042,2026-11-19,Kiran Shah,Automation Plus,East,Failed,4999,UPI
+JT-0043,2026-11-22,Ananya Iyer,Enterprise Desk,South,Completed,8999,Card
+JT-0044,2026-11-25,Kabir Singh,Team Growth,North,Pending,2499,Net Banking
+JT-0045,2026-11-01,Neha Rao,Enterprise Desk,West,Failed,8999,UPI
+JT-0046,2026-11-04,Rohan Das,Studio Starter,East,Completed,1299,Card
+JT-0047,2026-11-07,Isha Sen,Automation Plus,South,Pending,4999,Net Banking
+JT-0048,2026-11-10,Aditya Jain,Studio Starter,North,Refunded,1799,UPI

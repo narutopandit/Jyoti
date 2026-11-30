@@ -1,0 +1,2 @@
+# Local dashboard API
+Run `python server.py` using Python 3.9+ from this folder. Default URL: `http://localhost:8768`. GET `/health`, `/api/summary` and `/api/transactions`. No account or database is needed. Endpoints are read-only and return the supplied populated records. If port 8768 is occupied, set `API_PORT` to a different number and adjust the frontend endpoint configuration. The React app defaults to port 5173.
