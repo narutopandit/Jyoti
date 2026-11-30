@@ -122,6 +122,42 @@
   background-color: var(--color-teal-deep);
 }
 
+.snapshotNotice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 18px;
+  padding: 14px 18px;
+  border: 1px solid #ecd9ae;
+  border-radius: var(--radius-lg);
+  background-color: #fdf7ea;
+  color: #6b5320;
+  font-size: 14px;
+}
+
+.snapshotText {
+  margin: 0;
+  min-width: 0;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.snapshotButton {
+  height: 36px;
+  padding: 0 16px;
+  border: 1px solid #d9bd83;
+  border-radius: var(--radius-sm);
+  background-color: #ffffff;
+  color: #6b5320;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.snapshotButton:hover {
+  background-color: #fbf1dc;
+}
+
 @keyframes shimmer {
   0% {
     background-position: 100% 50%;

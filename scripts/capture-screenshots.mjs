@@ -4,7 +4,7 @@
  *
  * Usage:
  *   node scripts/capture-screenshots.mjs [baseUrl]
- *   SCENARIO=state-error node scripts/capture-screenshots.mjs
+ *   SCENARIO=state-snapshot-fallback-1440 node scripts/capture-screenshots.mjs  (run with the API stopped)
  *
  * Requires the Vite dev server (default http://localhost:5173/) and the mock API.
  */
@@ -63,7 +63,7 @@ const SCENARIOS = [
     waitAfterNavigate: 1400,
   },
   {
-    name: 'state-error-1440',
+    name: 'state-snapshot-fallback-1440',
     width: 1440,
     height: 920,
   },

@@ -155,12 +155,13 @@ async function runChecks() {
 
     if (message.method === 'Fetch.requestPaused') {
       const requestId = message.params.requestId;
+      // A reload can cancel a paused request before we answer it, so ignore those races.
       if (failApiRequests) {
-        send('Fetch.failRequest', { requestId, errorReason: 'ConnectionRefused' });
+        send('Fetch.failRequest', { requestId, errorReason: 'ConnectionRefused' }).catch(() => {});
       } else if (pauseApiRequests) {
         pausedRequests.push(requestId);
       } else {
-        send('Fetch.continueRequest', { requestId });
+        send('Fetch.continueRequest', { requestId }).catch(() => {});
       }
       return;
     }
@@ -417,12 +418,34 @@ async function runChecks() {
   await send('Fetch.enable', { patterns: [{ urlPattern: '*api/*', requestStage: 'Request' }] });
   failApiRequests = true;
   await send('Page.reload');
-  const errorText = await waitFor("document.querySelector('[role=\"alert\"]')?.textContent.trim().replace(/\\s+/g, ' ')", 8000);
+  // Wait for the reloaded document to settle: either the snapshot table or the error panel.
+  await waitFor(`(() => {
+    if (document.readyState !== 'complete') return false;
+    if (document.querySelector('[aria-busy="true"]')) return false;
+    if (!document.querySelector('#dashboard-content')) return false;
+    return document.querySelectorAll('tbody tr').length > 0 || Boolean(document.querySelector('[role="alert"]'));
+  })()`, 12000);
+  const fallback = await evaluate(`(() => {
+    const notice = [...document.querySelectorAll('[role="status"]')]
+      .map((element) => element.textContent)
+      .join(' ')
+      .replace(/\\s+/g, ' ')
+      .trim();
+    return {
+      rows: document.querySelectorAll('tbody tr').length,
+      total: document.querySelector('section[aria-label="Sales summary"]')?.textContent || '',
+      notice,
+      alert: Boolean(document.querySelector('[role="alert"]')),
+    };
+  })()`);
   record(
     'QA-16',
-    'API unavailable',
-    /could not be loaded/i.test(errorText) && /localhost:8768/.test(errorText),
-    errorText.slice(0, 120),
+    'API unavailable falls back to snapshot',
+    fallback.rows === 48 &&
+      /bundled data snapshot/i.test(fallback.notice) &&
+      /54,888/.test(fallback.total) &&
+      !fallback.alert,
+    `rows=${fallback.rows} notice=${fallback.notice.slice(0, 80)} alert=${fallback.alert}`,
   );
   failApiRequests = false;
 

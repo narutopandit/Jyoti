@@ -1,3 +1,5 @@
+import { SNAPSHOT_SUMMARY, SNAPSHOT_TRANSACTIONS } from '../data/snapshot.js';
+
 const DEFAULT_API_BASE_URL = 'http://localhost:8768';
 
 export const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || DEFAULT_API_BASE_URL).replace(/\/+$/, '');
@@ -33,6 +35,20 @@ function assertSummary(summary) {
   }
 
   return summary;
+}
+
+export function getSnapshotData() {
+  if (!Array.isArray(SNAPSHOT_TRANSACTIONS)) {
+    throw new Error('The bundled snapshot has no transactions.');
+  }
+
+  const summary = assertSummary(SNAPSHOT_SUMMARY);
+
+  return {
+    summary,
+    transactions: SNAPSHOT_TRANSACTIONS,
+    snapshotAsOf: summary.as_of ?? null,
+  };
 }
 
 export async function fetchDashboardData(signal) {

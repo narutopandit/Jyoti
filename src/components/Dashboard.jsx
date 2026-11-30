@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import SummaryCard from './SummaryCard.jsx';
 import TransactionTable from './TransactionTable.jsx';
 import { API_BASE_URL } from '../lib/api.js';
-import { formatCount, formatInr } from '../lib/formatters.js';
+import { formatCount, formatDate, formatInr } from '../lib/formatters.js';
 import styles from './Dashboard.module.css';
 
 const DEFAULT_FILTERS = {
@@ -65,7 +65,16 @@ function DashboardSkeleton() {
   );
 }
 
-export default function Dashboard({ id, summary, transactions, isLoading, error, onRetry }) {
+export default function Dashboard({
+  id,
+  summary,
+  transactions,
+  isLoading,
+  error,
+  isUsingSnapshot,
+  snapshotAsOf,
+  onRetry,
+}) {
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
 
   const visibleTransactions = useMemo(
@@ -122,6 +131,20 @@ export default function Dashboard({ id, summary, transactions, isLoading, error,
           </p>
           <button type="button" className={styles.retryButton} onClick={onRetry}>
             Try again
+          </button>
+        </div>
+      ) : null}
+
+      {!isLoading && !hasError && isUsingSnapshot ? (
+        <div className={styles.snapshotNotice} role="status">
+          <p className={styles.snapshotText}>
+            Live API unavailable at <code className={styles.code}>{API_BASE_URL}</code> — showing the
+            bundled data snapshot
+            {snapshotAsOf ? ` as of ${formatDate(snapshotAsOf)}` : ''}. These are the supplied
+            transaction records, not live figures.
+          </p>
+          <button type="button" className={styles.snapshotButton} onClick={onRetry}>
+            Try live API again
           </button>
         </div>
       ) : null}

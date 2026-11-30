@@ -2,7 +2,9 @@
 
 A one-page responsive React admin dashboard for sales metrics and transaction logs. It reads the
 supplied read-only local API (48 transactions, November 2026) and provides summary cards, a
-filterable/sortable transaction log, and explicit loading, empty and error states.
+filterable/sortable transaction log, and explicit loading, empty and error states. If the API cannot be
+reached, the dashboard renders a bundled snapshot of the supplied records behind a "Live API
+unavailable" notice instead of showing an empty screen.
 
 Built with React 18, Vite 5 and CSS Modules. No UI framework, no inline styles.
 
@@ -68,11 +70,11 @@ src/
 ├── components/
 │   ├── Header.jsx              # page title, reporting period, mobile top bar + menu button
 │   ├── Sidebar.jsx             # brand lockup, numbered nav with active state, off-canvas mobile panel
-│   ├── Dashboard.jsx           # filter/sort state, derived rows, loading skeleton, error panel
+│   ├── Dashboard.jsx           # filter/sort state, derived rows, loading skeleton, snapshot notice, error panel
 │   ├── SummaryCard.jsx         # reusable metric card (label, value, hint)
 │   └── TransactionTable.jsx    # filter controls, result count, table, empty state
 ├── hooks/
-│   └── useDashboardData.js     # fetch + abort + retry, loading/error state
+│   └── useDashboardData.js     # fetch + abort + retry, snapshot fallback
 ├── lib/
 │   ├── api.js                  # base URL, fetch helpers, payload validation
 │   └── formatters.js           # INR grouping, human-readable dates, reporting period
@@ -90,7 +92,7 @@ custom properties in `src/styles/base.css` so padding and typography stay consis
 - **Date range** — optional From/To bounds (inclusive), limited to the dates present in the data.
 - **Sort by date** — Newest first / Oldest first, with transaction ID as a stable tie-breaker.
 - **Reset filters** — restores the full list and the default newest-first order; disabled when nothing is applied.
-- The result line (`Showing X of 48 transactions`) is a live region, as are the loading and error states.
+- The result line (`Showing X of 48 transactions`) is a live region, as are the loading, snapshot and error states.
 
 ### Responsive behaviour
 
@@ -128,10 +130,10 @@ state and the mobile drawer in Chrome 141 on Windows.
 ## Deployment note
 
 No live deployment is included. This is a static Vite app, so `dist/` can be hosted on Netlify,
-Vercel or any static host, but the bundled API is a local Python server: a hosted build has no API
-unless you host those three read-only JSON endpoints yourself (or allow the deployed origin in CORS)
-and point `VITE_API_BASE_URL` at them. Without that, a deployed build correctly shows the
-"Dashboard data could not be loaded" state rather than inventing data.
+Vercel or any static host. A hosted build has no Python API, so `src/data/snapshot.js` (a bundled copy
+of `mock-backend/summary.json` and `mock-backend/transactions.json`) is used automatically and the page
+is labelled as showing that snapshot. To display live figures instead, host the three read-only JSON
+endpoints, allow the deployed origin in their CORS headers, and set `VITE_API_BASE_URL` at build time.
 
 ## Notes and limitations
 

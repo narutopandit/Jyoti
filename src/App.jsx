@@ -7,7 +7,8 @@ import { formatPeriod } from './lib/formatters.js';
 import styles from './styles/App.module.css';
 
 export default function App() {
-  const { summary, transactions, isLoading, error, retry } = useDashboardData();
+  const { summary, transactions, isLoading, error, isUsingSnapshot, snapshotAsOf, retry } =
+    useDashboardData();
   const [isNavOpen, setIsNavOpen] = useState(false);
   const [activeNav, setActiveNav] = useState('overview');
 
@@ -73,6 +74,8 @@ export default function App() {
           transactions={transactions}
           isLoading={isLoading}
           error={error}
+          isUsingSnapshot={isUsingSnapshot}
+          snapshotAsOf={snapshotAsOf}
           onRetry={retry}
         />
       </div>

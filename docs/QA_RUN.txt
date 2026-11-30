@@ -1,4 +1,4 @@
-QA run — 2026-11-30T12:54:57.116Z
+QA run — 2026-11-30T17:41:04.612Z
 App: http://localhost:5173/   API: http://localhost:8768
 Browser: Google Chrome (headless, Chrome DevTools emulation)
 
@@ -21,7 +21,7 @@ QA-23,Semantic elements,Pass,6 scope=col headers, caption present
 QA-22,Keyboard,Pass,first Tab → "Skip to dashboard content", second Tab → A "01Overview"
 QA-24,Visual consistency,Pass,navy sidebar, #F5F8F7 page, h1 30px, radius 18px, padding 22px 26px 24px
 QA-26,Console,Pass,no console errors or uncaught exceptions
-QA-16,API unavailable,Pass,Dashboard data could not be loadedCould not reach the dashboard API. Check that the local read-only API is running and a
+QA-16,API unavailable falls back to snapshot,Pass,rows=48 notice=Live API unavailable at http://localhost:8768 — showing the bundled data snapsho alert=false
 QA-17,Loading state,Pass,Loading dashboard data…
 QA-18,Desktop 1440px,Pass,scrollWidth 1440/1440, 3 card column(s), sidebar visible, table overflow auto
 QA-19,Small desktop 1024px,Pass,scrollWidth 1024/1024, 3 card column(s), sidebar hidden, table overflow auto

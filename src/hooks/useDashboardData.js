@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useState } from 'react';
-import { fetchDashboardData } from '../lib/api.js';
+import { fetchDashboardData, getSnapshotData } from '../lib/api.js';
 
 const initialState = {
   summary: null,
   transactions: [],
   isLoading: true,
   error: null,
+  isUsingSnapshot: false,
+  snapshotAsOf: null,
 };
 
 export default function useDashboardData() {
@@ -24,14 +26,35 @@ export default function useDashboardData() {
           return;
         }
 
-        setState({ summary, transactions, isLoading: false, error: null });
+        setState({
+          summary,
+          transactions,
+          isLoading: false,
+          error: null,
+          isUsingSnapshot: false,
+          snapshotAsOf: null,
+        });
       })
       .catch((error) => {
         if (!isActive || error.name === 'AbortError') {
           return;
         }
 
-        setState((previous) => ({ ...previous, isLoading: false, error }));
+        // The API is unreachable: show the bundled snapshot rather than an empty screen.
+        try {
+          const snapshot = getSnapshotData();
+
+          setState({
+            summary: snapshot.summary,
+            transactions: snapshot.transactions,
+            isLoading: false,
+            error: null,
+            isUsingSnapshot: true,
+            snapshotAsOf: snapshot.snapshotAsOf,
+          });
+        } catch {
+          setState((previous) => ({ ...previous, isLoading: false, error }));
+        }
       });
 
     return () => {

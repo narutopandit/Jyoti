@@ -17,7 +17,10 @@ and design references:
   Refunded/Failed), optional inclusive date range, date ordering
   (Newest/Oldest) with stable tie-breaking, and a reset control.
 - Clear loading (skeleton + aria-busy status), empty, and API-unavailable
-  states, with a retry action.
+  states, with a retry action. When the API cannot be reached the dashboard
+  still shows the supplied records from a bundled snapshot
+  (src/data/snapshot.js) behind a clear "Live API unavailable" notice, so a
+  hosted or offline build is never blank.
 - Reusable components (Header, Sidebar, Dashboard, SummaryCard,
   TransactionTable) each with its own CSS Module; design tokens in
   src/styles/base.css. No inline styles, no UI framework.
@@ -32,9 +35,9 @@ URLS / HOW TO RUN
 ------------------------------------------------------------
 Repository: not published - the source is this folder (git-ready, no
 node_modules or dist committed).
-Live deployment: none. The app is static and deployable, but the supplied API
-is a local Python server; a hosted copy would need those endpoints hosted and
-CORS updated. See README.md "Deployment note".
+Live deployment: none. The app is static and deployable: a hosted build shows
+the bundled snapshot until the three read-only JSON endpoints are hosted and
+wired in with VITE_API_BASE_URL. See README.md "Deployment note".
 
 Local run:
   1) cd mock-backend && python server.py        -> http://localhost:8768
@@ -59,7 +62,8 @@ Windows 11, Node 22, Python 3.13. Dev server + mock API running locally.
   design tokens, and zero console errors/exceptions.
 - npm run build completed successfully.
 - Screenshots captured at 1440x920, 1024x900, 768x1400 and 390x1200, plus
-  filtered, empty, loading, error and mobile-navigation states, in
+  filtered, empty, loading, API-unavailable snapshot and mobile-navigation
+  states, in
   docs/screenshots/.
 - docs/QA_TEST_CASES.csv completed with the observed results.
 
